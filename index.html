@@ -1,0 +1,523 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Valeria Studio | Diseño y Desarrollo Web Freelance</title>
+
+    <meta name="description" content="Diseño y desarrollo web freelance. Creo páginas web personalizadas, landing pages y experiencias digitales interactivas para marcas, emprendedores y negocios.">
+
+    <meta name="author" content="Valeria Hernández">
+
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:title" content="Valeria Studio | Creative Web Design">
+
+    <meta property="og:description" content="Transformo ideas en experiencias digitales que no pasan desapercibidas. Diseño y desarrollo web personalizado.">
+
+    <meta name="theme-color" content="#102b30">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    
+    <div class="loader" id="loader">
+    <span>WELCOME TO MY WORLD</span>
+    <h1 id="counter">0%</h1>
+    <span>VALERIA STUDIO</span>
+</div>
+
+<img
+    src="images/valeria-push.gif"
+    id="pushCharacter"
+    class="push-character"
+    alt=""
+    aria-hidden="true"
+>
+
+    <div class="world">
+
+        <div class="grain"></div>
+        <div class="stars" id="stars"></div>
+
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="cloud cloud-three"></div>
+        <div class="cloud cloud-four"></div>
+
+        <div class="landscape landscape-back"></div>
+        <div class="landscape landscape-front"></div>
+
+        <header>
+            <a href="#" class="logo">VALERIA STUDIO®</a>
+
+            <button data-panel="contacto" class="contact-button">
+                HABLEMOS ↗
+            </button>
+
+            <button data-panel="about">
+                SOBRE MÍ
+            </button>
+        </header>
+
+        <main class="scene">
+
+            <div class="side-text left-text">
+                <button data-panel="servicios">
+                    DISEÑO WEB<br>
+                    & CREATIVIDAD
+                </button>
+                <span>✳</span>
+            </div>
+
+            <div class="center-stage">
+
+                <div class="name">
+                    <span>VALERIA</span>
+                    <span>HERNÁNDEZ</span>
+                </div>
+
+                <div class="character-stage">
+
+                    <span class="sparkle sparkle-one">✦</span>
+                    <span class="sparkle sparkle-two">✧</span>
+
+                    <div class="speech" id="speech">
+                        ¡Hola! Bienvenido a mi mundo.
+                    </div>
+
+                    <img
+                        src="images/valeria-idle.png"
+                        alt="Caricatura animada de Valeria"
+                        class="character"
+                        id="character"
+                        tabindex="0"
+                        role="button"
+                        aria-label="Saludar a Valeria"
+                    >
+
+                    <div class="character-shadow"></div>
+
+                </div>
+
+                <div class="profession">
+                    <span>WEB DESIGNER</span>
+                    <span>& DEVELOPER</span>
+                </div>
+
+                <p class="tagline">
+                    TRANSFORMO IDEAS EN EXPERIENCIAS DIGITALES QUE NO PASAN DESAPERCIBIDAS.
+                </p>
+
+            </div>
+
+            <div class="side-text right-text">
+                <button data-panel="proyectos">
+                    INDEPENDENT<br>
+                    FREELANCER
+                </button>
+                <span>✷</span>
+            </div>
+
+        </main>
+
+        <footer>
+
+            <button data-panel="proyectos">
+                EXPLORAR PROYECTOS ↗
+            </button>
+
+            <span class="interaction-hint">
+                INTERACTÚA CONMIGO ✦
+            </span>
+
+            <div class="socials">
+                <a href="https://www.linkedin.com/in/valeria-hernandez-001b4524a/"
+                   target="_blank" rel="noopener">LinkedIn</a>
+
+                <a href="https://github.com/valeriacarvjal"
+                   target="_blank" rel="noopener">GitHub</a>
+            </div>
+
+        </footer>
+
+    </div>
+
+    <!-- VENTANAS INTERACTIVAS -->
+
+    <section class="panel" id="about" aria-hidden="true">
+
+    <button class="close-panel">
+        VOLVER AL BOSQUE ×
+    </button>
+
+    <span class="panel-label">
+        01 / BEHIND THE SCREEN
+    </span>
+
+    <h2>
+        ¡Hola!<br>
+        Soy Valeria. ✦
+    </h2>
+
+    <p>
+        Soy diseñadora y desarrolladora web freelance,
+        apasionada por la creatividad, la tecnología
+        y los pequeños detalles que hacen la diferencia.
+    </p>
+
+    <p style="margin-top: 20px;">
+        Creé Valeria Studio para ayudar a marcas,
+        emprendedores y pequeños negocios a construir
+        una presencia digital con personalidad.
+    </p>
+
+    <p style="margin-top: 20px;">
+        Mi objetivo no es simplemente crear una página web,
+        sino diseñar una experiencia que represente tu marca,
+        conecte con tus clientes y te ayude a destacar.
+    </p>
+
+    <div class="skills">
+
+        <span>Diseño personalizado</span>
+        <span>Desarrollo web</span>
+        <span>Diseño responsive</span>
+        <span>Experiencias interactivas</span>
+        <span>Creatividad digital</span>
+        <span>Atención personalizada</span>
+
+    </div>
+
+    <div style="margin-top: 45px;">
+
+        <button class="service-contact" data-panel="contacto">
+            TRABAJEMOS JUNTOS ↗
+        </button>
+
+    </div>
+
+</>
+
+    </section>
+
+  <section <section class="panel services-panel" id="servicios" aria-hidden="true">
+
+    <button class="close-panel">
+        VOLVER AL BOSQUE ×
+    </button>
+
+    <span class="panel-label">02 / WHAT I DO</span>
+
+    <h2 class="services-title">
+        Hagamos algo<br>
+        increíble <span>✦</span>
+    </h2>
+
+    <p class="services-intro">
+        Cada negocio tiene una historia que merece ser contada.
+        Diseño y desarrollo páginas web personalizadas que conectan
+        con tu público, reflejan tu identidad y ayudan a crecer
+        a tu negocio.
+    </p>
+
+    <div class="services-list">
+
+        <div class="service-item">
+            <span class="service-number">01</span>
+
+            <div>
+                <h3>Diseño web personalizado</h3>
+                <p>
+                    Páginas web únicas, adaptadas a la identidad
+                    de tu marca y a las necesidades de tus clientes.
+                </p>
+            </div>
+
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-item">
+            <span class="service-number">02</span>
+
+            <div>
+                <h3>Landing pages</h3>
+                <p>
+                    Páginas estratégicas para promocionar tus
+                    servicios, presentar productos y captar clientes.
+                </p>
+            </div>
+
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-item">
+            <span class="service-number">03</span>
+
+            <div>
+                <h3>Desarrollo web interactivo</h3>
+                <p>
+                    Experiencias digitales modernas con animaciones,
+                    interacciones y diseños adaptados a móviles.
+                </p>
+            </div>
+
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-item">
+            <span class="service-number">04</span>
+
+            <div>
+                <h3>Catálogos y tiendas web</h3>
+                <p>
+                    Escaparates digitales para mostrar tus productos,
+                    facilitar pedidos y conectar con tus compradores.
+                </p>
+            </div>
+
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-item">
+            <span class="service-number">05</span>
+
+            <div>
+                <h3>Rediseño y mantenimiento web</h3>
+                <p>
+                    Renuevo tu página actual para mejorar su imagen,
+                    funcionalidad y experiencia de navegación.
+                </p>
+            </div>
+
+            <span class="service-arrow">↗</span>
+        </div>
+
+    </div>
+
+    <div class="services-bottom">
+
+        <p>
+            ¿Tienes una idea? Construyamos algo que haga
+            destacar tu negocio.
+        </p>
+
+        <button class="service-contact" data-panel="contacto">
+            SOLICITA TU PRESUPUESTO ↗
+        </button>
+
+    </div>
+
+</section>
+
+</section>
+    
+
+    <section class="panel projects-panel" id="proyectos" aria-hidden="true">
+
+    <button class="close-panel">VOLVER AL BOSQUE ×</button>
+
+    <div class="gallery-header">
+        <span>SELECTED WORK / 2026</span>
+        <h2>MI UNIVERSO CREATIVO</h2>
+    </div>
+
+    <div class="gallery-categories">
+        <span>WEB DESIGN</span>
+        <span>CREATIVE DEVELOPMENT</span>
+        <span>UI DESIGN</span>
+    </div>
+
+    <div class="project-gallery" id="projectGallery">
+
+        <a class="gallery-project project-one"
+           href="https://aurea-landing-page-iota.vercel.app/"
+           target="_blank" rel="noopener">
+
+            <img src="images/aurea.png" alt="Proyecto Auréa">
+
+            <div class="project-info">
+                <span>01 / WEB DESIGN</span>
+                <h3>Auréa ↗</h3>
+            </div>
+
+        </a>
+
+        <a class="gallery-project project-two"
+           href="https://valeriacarvjal.github.io/soul-luz/"
+           target="_blank" rel="noopener">
+
+            <img src="images/soul-luz.png" alt="Proyecto Soul y Luz">
+
+            <div class="project-info">
+                <span>02 / CREATIVE DEVELOPMENT</span>
+                <h3>Soul y Luz ↗</h3>
+            </div>
+
+        </a>
+
+        <a class="gallery-project project-three"
+           href="https://valeriacarvjal.github.io/TaskFlow-Compartido/"
+           target="_blank" rel="noopener">
+
+            <img src="images/taskflow.png" alt="Proyecto TaskFlow">
+
+            <div class="project-info">
+                <span>03 / WEB APPLICATION</span>
+                <h3>TaskFlow ↗</h3>
+            </div>
+
+        </a>
+
+        <a class="gallery-project project-four"
+           href="https://github.com/valeriacarvjal/BookFinder"
+           target="_blank" rel="noopener">
+
+            <img src="images/bookfinder.png" alt="Proyecto BookFinder">
+
+            <div class="project-info">
+                <span>04 / API DEVELOPMENT</span>
+                <h3>BookFinder ↗</h3>
+            </div>
+
+        </a>
+        <a class="gallery-project project-five"
+   href="https://valeriacarvjal.github.io/Vertice-Landing-Page/"
+   target="_blank" rel="noopener">
+
+    <img src="images/vertice.png" alt="Proyecto Vértice">
+
+    <div class="project-info">
+        <span>05 / LANDING PAGE</span>
+        <h3>Vértice ↗</h3>
+    </div>
+
+</a>
+
+<a class="gallery-project project-six"
+   href="https://valeriacarvjal.github.io/portfolio/"
+   target="_blank" rel="noopener">
+
+    <img src="images/portfolio.png" alt="Portfolio personal">
+
+    <div class="project-info">
+        <span>06 / PERSONAL WEBSITE</span>
+        <h3>Personal Portfolio ↗</h3>
+    </div>
+
+</a>
+
+    </div>
+
+    <div class="gallery-bottom">
+
+        <p>
+            Una colección de ideas transformadas
+            en experiencias digitales.
+        </p>
+
+        <div class="gallery-controls">
+
+            <span>LINEAL</span>
+
+            <button id="galleryToggle"
+                    class="gallery-toggle"
+                    aria-label="Cambiar composición"
+                    aria-pressed="false">
+                <span></span>
+            </button>
+
+            <span>DISPERSA</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <section <section class="panel" id="contacto" aria-hidden="true">
+
+    <button class="close-panel">
+        VOLVER AL BOSQUE ×
+    </button>
+
+    <span class="panel-label">
+        04 / LET'S CONNECT
+    </span>
+
+    <h2>
+        Let's create<br>
+        something great! ✦
+    </h2>
+
+    <p>
+        ¿Tienes un negocio, una marca o una idea
+        que quieres llevar al mundo digital?
+        Me encantaría conocer tu proyecto.
+    </p>
+
+    <p style="margin-top: 20px;">
+        Cuéntame qué necesitas y trabajaremos juntos
+        para encontrar la mejor solución para tu negocio.
+    </p>
+
+    <div style="margin-top: 35px;">
+
+        <a class="service-contact"
+           href="mailto:valecarvajalhernandez@gmail.com?subject=Solicitud%20de%20presupuesto%20-%20Valeria%20Studio">
+
+            SOLICITA TU PRESUPUESTO ↗
+
+        </a>
+
+    </div>
+
+    <div class="panel-list">
+
+        <a href="https://wa.me/34617993589?text=Hola%2C%20Valeria%21%20He%20visitado%20tu%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20y%20un%20presupuesto%20para%20mi%20proyecto."
+   target="_blank"
+   rel="noopener">
+
+    WhatsApp ↗
+
+</a>
+
+        <a href="mailto:valecarvajalhernandez@gmail.com">
+            Email ↗
+        </a>
+
+        <a href="https://www.linkedin.com/in/valeria-hernandez-001b4524a/"
+           target="_blank" rel="noopener">
+            LinkedIn ↗
+        </a>
+
+        <a href="https://github.com/valeriacarvjal"
+           target="_blank" rel="noopener">
+            GitHub ↗
+        </a>
+
+    </div>
+
+    <p style="margin-top: 40px; font-size: 13px;">
+        ✦ Disponible para proyectos freelance internacionales.
+        Trabajo 100% en remoto.
+    </p>
+
+</section>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
